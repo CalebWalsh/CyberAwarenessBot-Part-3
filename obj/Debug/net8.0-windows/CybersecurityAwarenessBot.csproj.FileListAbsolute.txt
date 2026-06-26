@@ -1,0 +1,28 @@
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.exe
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.deps.json
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.runtimeconfig.json
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.pdb
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.AssemblyInfoInputs.cache
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.AssemblyInfo.cs
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.csproj.CoreCompileInputs.cache
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\refint\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.pdb
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.genruntimeconfig.cache
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_Enhanced_4\enhanced\obj\Debug\net8.0-windows\ref\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.exe
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.deps.json
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.runtimeconfig.json
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\bin\Debug\net8.0-windows\CybersecurityAwarenessBot.pdb
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.AssemblyInfoInputs.cache
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.AssemblyInfo.cs
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.csproj.CoreCompileInputs.cache
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\refint\CybersecurityAwarenessBot.dll
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.pdb
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\CybersecurityAwarenessBot.genruntimeconfig.cache
+C:\Users\Caleb\Downloads\CybersecurityAwarenessBot_Part3_\Part 3\obj\Debug\net8.0-windows\ref\CybersecurityAwarenessBot.dll
